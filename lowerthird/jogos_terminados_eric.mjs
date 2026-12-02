@@ -2996,6 +2996,10 @@ export function adicionarLista() {
        {
         'titulo': 'Agellos 2',
         'descricao': 'PC'
+       },
+       {
+        'titulo': 'Valis The Fantasm Soldier',
+        'descricao': 'Nintendo'
        }
     ]
   });
